@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ashvi - Student Profile</title>
+<link rel="stylesheet" href="style1.css">
+</head>
+<body>
+<div class="container">
+<h1 id="main-heading">My Student Profile</h1>
+<div class="profile">
+<h2 class="name">Ashvi</h2>
+<p class="info">
+Welcome to my personal student profile webpage.
+This webpage provides information about my
+education, hometown, interests, hobbies,
+skills and future goals.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>About Myself</h2>
+<p>
+My name is Ashvi. I am currently
+pursuing Bachelor of Engineering (B.E.)
+in Computer Science and Engineering from
+Chitkara University.
+</p>
+
+<p>
+I am interested in learning new technologies
+and improving my technical knowledge.
+I enjoy exploring computers and understanding
+how different applications and websites work.
+</p>
+<p>
+I believe in learning new things, gaining
+experience and improving myself through
+regular practice.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>Personal Information</h2>
+<p><b>Name:</b> Ashvi</p>
+<p><b>Course:</b> B.E.</p>
+<p><b>Branch:</b> Computer Science and Engineering</p>
+<p><b>University:</b> Chitkara University</p>
+<p><b>School:</b> R.M.M.D.A.V Public School</p>
+<p><b>Hometown:</b> Raman Mandi</p>
+<p><b>District:</b> Bathinda</p>
+<p><b>State:</b> Punjab</p>
+</div>
+<hr>
+<div class="section">
+<h2>Educational Background</h2>
+<p>
+I completed my school education from
+R.M.M.D.A.V Public School, Raman Mandi.
+During my school years, I developed an
+interest in computers and technology.
+</p>
+<p>
+Currently, I am pursuing B.E. in
+Computer Science and Engineering from
+
+Chitkara University. I am learning
+programming languages, computer systems,
+mathematics and web development.
+</p>
+<p>
+My aim is to gain good technical knowledge
+and develop practical skills that will
+help me in my future career.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>My Hometown</h2>
+<p>
+My hometown is Raman Mandi, which is
+situated in Bathinda district of Punjab.
+ It is a beautiful place surrounded by 
+ Greenery and fields..
+</p>
+<p>
+I have spent my school years in my hometown.
+It is an important part of my life and
+holds many memories.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>My Hobbies and Interests</h2>
+<p>
+Apart from academics, I enjoy spending
+time on activities that help me learn
+and improve my skills.
+</p>
+
+<ul>
+<li>Learning about new technologies</li>
+<li>Exploring computers and the internet</li>
+<li>Listening to Music</li>
+<li>Playing Sports</li>
+<li>Travelling to new places</li>
+<li>Spending time with friends and family</li>
+</ul>
+</div>
+<hr>
+<div class="section">
+<h2>My Technical Skills</h2>
+<p>
+As a Computer Science Engineering student,
+I am developing my technical skills
+through college subjects and practical work.
+</p>
+<p class="skill">HTML</p>
+<p class="skill">CSS</p>
+<p class="skill">C Programming</p>
+<p class="skill">Basic Computer Knowledge</p>
+<p>
+I am continuously trying to improve
+my programming and problem-solving
+abilities through practice.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>My Strengths</h2>
+<ul>
+<li>Willingness to learn new things</li>
+<li>Positive attitude towards learning</li>
+<li>Interest in technology</li>
+<li>Hardworking and responsible</li>
+<li>Ability to work in a team</li>
+
+</ul>
+</div>
+<hr>
+<div class="section">
+<h2>My Career Goals</h2>
+<p>
+My main career goal is to become a
+successful software engineer and build
+a good career in the field of technology.
+</p>
+<p>
+I want to improve my programming skills,
+learn different computer languages and
+understand modern technologies.
+</p>
+<p>
+I also want to work on real-world projects,
+gain practical experience and use my
+knowledge to solve different problems.
+</p>
+</div>
+<hr>
+<div class="section">
+<h2>Contact Information</h2>
+<p>
+Thank you for visiting my student profile.
+This webpage gives a brief introduction
+about me, my education and my interests.
+</p>
+<p><b>Name:</b>Ashvi</p>
+<p>
+<b>Hometown:</b>
+Raman Mandi, Bathinda , Punjab
+</p>
+
+<p>
+<b>University:</b> Chitkara University
+</p>
+</div>
+<footer>
+<p id="footer-text">
+Thank You for Visiting My Profile!
+</p>
+<p class="footer-info">
+Created by Ashvi`
+</p>
+</footer>
+</div>
+</body>
+</html>
