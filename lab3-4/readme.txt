@@ -1,36 +1,96 @@
-PERSONAL WEBSITE
+PROJECT TITLE: MY PERSONAL WEBSITE
 
-Project Overview
+STUDENT DETAILS:
+Name: Ashvi
+Roll Number: 2610990543
+Course: Bachelor of Engineering (B.E.)
+Branch: Computer Science and Engineering
 
-This project is a simple multi-page personal website created using HTML.
-It presents personal information, educational background, hobbies and
-interests, and future career goals.
+1. PROJECT DESCRIPTION
 
-Pages Included
+This project is a multi-page personal website developed using HTML5. It introduces me and provides information about my education, hobbies, interests, personal strengths and future career goals.
 
-1.  page1.html - Home Page
-    -   Personal introduction
-    -   Personal details and hometown
-    -   Course and branch information
-    -   Personal strengths
-    -   Navigation to the other pages
-2.  page2.html - Education Page
-    -   Schooling information
-    -   Higher education details
-    -   Educational institutions and field of study
-    -   Subjects and technical skills to learn
-    -   Learning approach
-3.  page3.html - Hobbies and Interests Page
-    -   Technology and coding
-    -   Gaming
-    -   Music
-    -   Exploring new technology
-    -   Favourite activities and their benefits
-    -   Link to MDN Web Docs for HTML
-4.  page4.html - Goals and Future Page
-    -   Career goal
-    -   Skills to develop
-    -   Short-term goals
-    -   Long-term goals
-    -   Personal message and conclusion
+The website consists of four interconnected HTML pages with a common navigation menu.
 
+2. WEBSITE PAGES
+
+Page 1: Home (page1.html)
+
+* Personal introduction
+* Personal details
+* Educational information
+* Personal strengths
+* Navigation links
+
+Page 2: Education (page2.html)
+
+* Schooling details
+* Higher education
+* Educational background
+* Learning interests
+* Learning approach
+
+Page 3: Hobbies (page3.html)
+
+* Technology and Coding
+* Gaming
+* Music
+* Exploring New Technology
+* Favourite Activities
+
+Page 4: Future Goals (page4.html)
+
+* Career Goals
+* Skills Development
+* Short-Term Goals
+* Long-Term Goals
+* Personal Message
+
+3. TECHNOLOGIES USED
+
+* HTML5
+* Web Browser
+
+4. HTML CONCEPTS USED
+
+* Basic HTML Structure
+* Headings and Paragraphs
+* Text Formatting Tags
+* Hyperlinks
+* Navigation Menu
+* Ordered and Unordered Lists
+* Nested Lists
+* Tables and Captions
+* Header, Main and Footer
+* Horizontal Lines
+* Blockquote
+* External Links
+* Semantic HTML Elements
+
+5. PROJECT FEATURES
+
+* Four interconnected web pages.
+* Easy navigation between pages.
+* Personal and educational information.
+* Tables for displaying details.
+* Internal and external hyperlinks.
+* Simple and structured webpage layout.
+
+6. HOW TO RUN THE PROJECT
+7. Download the project files.
+8. Keep all four HTML files in the same folder.
+9. Open page1.html in any web browser.
+10. Click the navigation links to explore other pages.
+11. PROJECT OBJECTIVE
+
+The objective of this project is to understand basic HTML concepts, learn how to create multiple web pages and connect them using hyperlinks and navigation menus.
+
+8. AUTHOR INFORMATION
+
+Name: Ashvi
+Roll Number: 2610990543
+Department: Computer Science and Engineering
+
+Created for educational purposes.
+
+© 2026 My Personal Website. All Rights Reserved.
